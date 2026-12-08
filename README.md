@@ -6,6 +6,8 @@
 
 SHIP/1 — The Evidence-First TypeScript Delivery Protocol. A tiny program that writes a reusable prompt formula to `/output/entry.txt` (994 characters). Paste the output to an AI coding agent to build a TypeScript app in one pass.
 
+The program assembles the formula from its sections (header, ROLE, CONTRACT, BUILD, RULES, VERIFY, PROVE), checks it before writing — 1–1000 characters, not only whitespace, starting with the SHIP/1 header — and reads `entry.txt` back after writing to verify the file matches the formula exactly.
+
 ## Run
 
 ```bash
