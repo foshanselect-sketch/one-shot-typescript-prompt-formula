@@ -14,6 +14,8 @@ python3 main.py
 
 Stdlib only, no network, no dependencies.
 
+Before writing, `main.py` self-checks the formula: it must be 1–1000 characters, not only whitespace, and start with the `SHIP/1` header. After writing, it reads `entry.txt` back and verifies the file matches the formula exactly; any failure raises an error instead of writing a bad entry.
+
 ## The formula it outputs
 
 ```
